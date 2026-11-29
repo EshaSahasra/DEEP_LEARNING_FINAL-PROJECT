@@ -1,4 +1,4 @@
-# 🐾 Paw Sense: Intelligent Pet Health, Nutrition Bio-Sensing & Diagnostics
+# 🐾 Paw Sense: AI Powered Smart Collar Belt
 
 [![Deep Learning CDS301](https://img.shields.io/badge/Course-CDS301%20Deep%20Learning-blue.svg)](PROJECT_REPORT.md)
 [![Edge AI](https://img.shields.io/badge/Inference-Ollama%20%7C%20RTX%20GPU-purple.svg)](https://ollama.ai)
