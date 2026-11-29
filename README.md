@@ -7,8 +7,7 @@
 
 > **Sai University — School of Computing & Data Science**  
 > **Course:** CDS301 Deep Learning (Semester V)  
-> **Project Title:** Multimodal Edge Deep Learning for Non-Invasive Pet Health Monitoring, Volumetric Calorie Bio-Sensing, and Clinical Veterinary Diagnostics.
-
+> **Project Title:** Paw Sense: AI Powered Smart Collar Belt
 ---
 
 ## 📌 Executive Overview
@@ -199,8 +198,7 @@ For detailed mathematical derivations, convolution layer specifications, clinica
 
 - **Sai University — School of Computing & Data Science**
 - **Course:** CDS301: Deep Learning
-- **Lead System Architect:** Saisravan V
-- **Co-Authors & Contributors:** Esha Sahasra & Team
+- **Team members:** Sahasra, Pooja Sree, Avignava Sree
 
 ---
 
